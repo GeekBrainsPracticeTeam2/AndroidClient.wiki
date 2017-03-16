@@ -10,6 +10,6 @@ Method **updateDictionary(String table)** - retrieve and store in cache actual d
 
 v. 1.0
 
-Method **getSitesDictionary()** - return List<DictionarySites> It checks if update for dictionary is needed, and update table.
+Method **getSitesDictionary()** - return `List<DictionarySites>` It checks if update for dictionary is needed, and update table.
 
-Method **getPersonsDictionary()** - return List<DictionaryPersons> It checks if update for dictionary is needed, and update table.
+Method **getPersonsDictionary()** - return `List<DictionaryPersons>` It checks if update for dictionary is needed, and update table.
