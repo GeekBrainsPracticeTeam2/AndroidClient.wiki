@@ -16,4 +16,4 @@ Method **getPersonsDictionary()** - return `List<DictionaryPersons>` It checks i
 
 v. 1.1
 
-Method **getTotalStats()** - return `List<TotalStatistics>` It is not checks updates, cause it gets actual information right form REST-service.
+Method **getTotalStats()** - return `List<TotalStatistics>` It is not check updates, cause it get actual information right form REST-service.
