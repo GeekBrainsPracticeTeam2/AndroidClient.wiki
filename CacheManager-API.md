@@ -13,3 +13,7 @@ v. 1.0
 Method **getSitesDictionary()** - return `List<DictionarySites>` It checks if update for dictionary is needed, and update table.
 
 Method **getPersonsDictionary()** - return `List<DictionaryPersons>` It checks if update for dictionary is needed, and update table.
+
+v. 1.1
+
+Method **getTotalStats()** - return `List<TotalStatistics>` It is not checks updates, cause it gets actual information right form REST-service.
