@@ -17,3 +17,7 @@ Method **getPersonsDictionary()** - return `List<DictionaryPersons>` It checks i
 v. 1.1
 
 Method **getTotalStats()** - return `List<TotalStatistics>` It is not check updates, cause it get actual information right form REST-service.
+
+v. 1.2
+
+Method **getTotalStatisticsBySite(int siteId)** - return `TotalStatistics` object for required siteId (from dictionary) or **null** if not found.
